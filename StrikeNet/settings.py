@@ -26,7 +26,7 @@ logging.basicConfig(level=logging.DEBUG)
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-9g68$i@i*@o@r7^pf4^qhl3l+gk@*os$-^j9dqrva2hmcr4y$n'
+SECRET_KEY = '\'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -96,7 +96,7 @@ DATABASES = {
     }
 }
 
-DATABASE_URL = "postgresql://strinknet_user:idT6l1sPY3vbLhFLwd6S0Hl1E5UUYZEU@dpg-d37eb7mmcj7s73fjd5og-a.oregon-postgres.render.com/strinknet"
+DATABASE_URL = "\"
 
 DATABASES = {
     "default": dj_database_url.parse(DATABASE_URL)
@@ -106,12 +106,12 @@ DATABASES = {
 # MEDIA_URL = "/media/"
 # MEDIA_ROOT = os.path.join(BASE_DIR, "media")
 
-DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
+DEFAULT_FILE_STORAGE = ''
 
 CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': 'da2x3za5a',
-    'API_KEY': '126867687332855',
-    'API_SECRET': 'cBXRc5yHCRkxg43oENctCHrQrqQ'
+    'CLOUD_NAME': '',
+    'API_KEY': '',
+    'API_SECRET': ''
 }
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
